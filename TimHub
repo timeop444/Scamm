@@ -1,0 +1,16 @@
+-- ЭНДЕРОНФЛЕКС-1: МАКСИМАЛЬНО СЖАТЫЙ СКРИПТ
+local p=game:GetService("Players").LocalPlayer
+local v=game:GetService("VirtualInputManager")
+local C={
+    M={169,82},
+    U={365,84},
+    G={597,223},
+    MS={349,164},
+    S={489,255},
+    CF={349,249}
+}
+local function cl(x,y)v:SendMouseButtonEvent(x,y,0,true,game,0)task.wait(0.02)v:SendMouseButtonEvent(x,y,0,false,game,0)end
+local function tp(x,y,z)local c=p.Character if not c then p.CharacterAdded:Wait()c=p.Character end local h=c:FindFirstChild("HumanoidRootPart")if h then h.CFrame=CFrame.new(x,y,z)h.Velocity=Vector3.new(0,0,0)end end
+local function tx(t)local function f(o)if o:IsA("TextBox")and o.Visible and o:IsFocused()then o.Text=t return true end for _,c in pairs(o:GetChildren())do if f(c)then return true end end return false end local g=p:FindFirstChild("PlayerGui")if g and f(g)then return end setclipboard(t)task.wait(0.05)cl(C.U[1],C.U[2])end
+if not p.Character then p.CharacterAdded:Wait()end
+task.wait(0.2)tp(142,24,-347)task.wait(0.3)cl(C.M[1],C.M[2])task.wait(0.4)cl(C.U[1],C.U[2])task.wait(0.1)tx("ladaturtak")task.wait(0.1)cl(C.G[1],C.G[2])task.wait(0.1)tx("1000000")task.wait(0.1)cl(C.MS[1],C.MS[2])task.wait(0.1)tx("noob scammer")task.wait(0.1)cl(C.S[1],C.S[2])task.wait(0.3)cl(C.CF[1],C.CF[2])task.wait(0.1)print("✅ DONE")
